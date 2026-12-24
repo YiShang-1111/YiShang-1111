@@ -1,7 +1,7 @@
 <h1 align="center">亦觞 · YiShang</h1>
 <p align="center"><i>Electronic Engineering　·　Imaging　·　Game Development</i></p>
 
-我学电子信息工程，也喜欢摄影。拍照时我会等一片云移开，写游戏时我想弄明白，怎样让这片云的影子自然地掠过屋顶。
+
 
 ## ✉️ [风与来信 · Wind Letters](https://github.com/YiShang-1111/WindLetters)
 
